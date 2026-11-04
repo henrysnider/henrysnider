@@ -1,4 +1,7 @@
-## Hi there 👋
+Hi! I'm a Sociology and Computer Science student at Hobart and William Smith Colleges.
+
+[Email](mailto:thehenrysnider@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/henry-snider)
 
 <!--
 **henrysnider/henrysnider** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
