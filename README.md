@@ -1,5 +1,6 @@
 Hi! I'm a Sociology and Computer Science student at Hobart and William Smith Colleges.
 
+[**henrysnider.dev**]](https://henrysnider.dev)
 [Email](mailto:thehenrysnider@gmail.com)
 [LinkedIn](https://www.linkedin.com/in/henry-snider)
 
